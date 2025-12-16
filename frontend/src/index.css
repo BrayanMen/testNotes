@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@plugin "@midudev/tailwind-animations";
+
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: content-box; 
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400;
+}
